@@ -9,4 +9,4 @@ Learning project built in Wokwi (Arduino Uno).
 - [ ] Step 4: Buzzer alarm when an object is too close
 
 ## Simulation
-Wokwi project: (paste your Wokwi link here)
+Wokwi project: (https://wokwi.com/projects/482360739682757633)
